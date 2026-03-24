@@ -1,0 +1,17 @@
+users->account create
+    account create 
+        register, login, password secure
+
+
+single user->ke pass users ki list hogi vo jise chahe massage kar skta hogi
+    chating 
+        socket-io setup
+        file sharing ke liye multer
+
+frontend
+    
+    login ,register page (dark mode,light mode)
+    user can be rename their name,
+    chating inter face,
+    
+

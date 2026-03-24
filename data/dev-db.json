@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "_id": "19d2081554cc008ee36",
+      "username": "testuser",
+      "email": "testuser@example.com",
+      "password": "$2b$10$R1F5BZ/9NfvHNxfZAU.vl.OEo5FsNTrwceZR8JXy9Q4yEgBGte8bW",
+      "profilepic": "default.jpg",
+      "createdAt": "2026-03-24T15:40:40.139Z",
+      "updatedAt": "2026-03-24T15:40:40.139Z"
+    }
+  ],
+  "messages": []
+}
